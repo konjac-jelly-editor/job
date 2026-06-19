@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+   
+   
+
+
+    </script>
+  <h1>Job Application For Microsoft</h1>
+  <p>Welcome to the job application page! Fill out the application to find out if you can get a job! Good Luck!</p>
+<form class="game" redirect ="/analytics.html" method="post" enctype="multipart/form-data">
+    <img src="sigmarayleigh.jpg" alt="Signature" width="300" height="200"><br><br>
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br><br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="john.doe@example.com" required><br><br>
+   <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required> <br><br>
+    Chose a File to Upload Your Resume: <br>
+    <input type="file" id="imageUpload" accept="image/*"> <br><br>
+
+<img id="preview" width="200" style="display:none; margin-top:10px;">
+  <script> 
+document.getElementById("imageUpload").addEventListener("change", function(event) {
+    const file = event.target.files[0];
+
+    if (file) {
+        const reader = new FileReader();
+
+        reader.onload = function(e) {
+            const preview = document.getElementById("preview");
+            preview.src = e.target.result;
+            preview.style.display = "block";
+        };
+
+        reader.readAsDataURL(file);
+    }
+});
+</script> <br><br>
+   <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="16" max="100" required><br><br>
+     <label for="hours">How many hours can you work per week?</label><br>
+    <input type="text" id="hours" name="hours" required><br><br>
+     <label for="gpa">What is your GPA?:</label><br>
+    <input type="number" id="gpa" name="gpa" min="0.0" max="4.0" required><br><br>
+     <label for="studied">Field of Study:</label><br>
+    <input type="text" id="studied" name="studied" required><br><br>
+     <label for="zipcode">Zip Code:</label><br>
+    <input type="text" id="zipcode" name="zipcode" pattern="[0-9]{5}" placeholder="12345" required><br><br>
+    <label for="adr">Address:</label><br>
+    <input type="text" id="adr" name="adr" placeholder="123 Main St, City, State" required><br><br>
+     <label for="college">College / University:</label><br>
+    <input type="text" id="college" name="college" placeholder="Example: University of Washington" required><br><br>
+        <label for="experience">Years of Experience:</label><br>
+    <input type="number" id="experience" name="experience" required><br><br>
+        <label for="position">Position Applying For:</label><br>
+    <input type="radio" id="html" name="part" value="HTML">
+  <label for="html">Part Time</label><br>
+  <input type="radio" id="css" name="part" value="CSS">
+  <label for="css">Full Time</label><br>
+  <input type="radio" id="javascript" name="part" value="JavaScript">
+  <label for="javascript">Internship</label><br><br>
+  <input class="coolsubmit" type="submit" id = "coolsubmit" value="Submit">
+
+</form>
+</script>
+</body>
+</html>
